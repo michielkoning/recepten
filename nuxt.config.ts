@@ -117,22 +117,7 @@ export default defineNuxtConfig({
         '**/*.{js,css,woff2,wasm,html}',
         '__nuxt_content/**/*.txt',
       ],
-      runtimeCaching: [
-        {
-          urlPattern: ({ request }) => request.destination === 'document',
-          handler: 'StaleWhileRevalidate',
-          options: {
-            cacheName: 'document',
-            expiration: {
-              maxEntries: 50,
-              purgeOnQuotaError: true,
-              maxAgeSeconds: 60 * 60 * 24,
-            },
-          },
-        },
-      ],
     },
-
     manifest: {
       id: 'recepten',
       categories: ['food'],
