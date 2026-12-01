@@ -109,10 +109,13 @@ export default defineNuxtConfig({
     strategies: 'generateSW',
     registerWebManifestInRouteRules: true,
     registerType: 'autoUpdate',
+    experimental: {
+      enableWorkboxPayloadQueryParams: true,
+    },
     workbox: {
       globPatterns: [
-        '**/*.{js,css,woff2,wasm}',
-        '/index.html',
+        '**/*.{js,css,woff2,wasm,html}',
+        '__nuxt_content/**/*.txt',
       ],
       runtimeCaching: [
         {
