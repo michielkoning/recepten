@@ -6,6 +6,7 @@ export default defineNuxtConfig({
     // '@nuxtjs/stylelint-module',
     '@vite-pwa/nuxt',
     '@nuxt/fonts',
+    'nuxt-llms',
   ],
   devtools: {
     enabled: true,
@@ -22,7 +23,7 @@ export default defineNuxtConfig({
     experimental: {
       sqliteConnector: 'native',
     },
-  }, 
+  },
   experimental: {
     webmcp: true,
     staticRoutes: true,
@@ -87,6 +88,18 @@ export default defineNuxtConfig({
         name: 'Domine',
         provider: 'google',
         global: true,
+      },
+    ],
+  },
+  llms: {
+    domain: 'https://recepten.michielkoning.nl/',
+    title: 'Recepten',
+    description: 'Mijn recepten',
+    sections: [
+      {
+        title: 'Recipes',
+        description: 'Recipes',
+        contentCollection: 'recipes',
       },
     ],
   },
