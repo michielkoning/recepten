@@ -16,6 +16,12 @@ export default defineNuxtConfig({
       htmlAttrs: {
         lang: 'nl',
       },
+      meta: [
+        {
+          'http-equiv': 'origin-trial',
+          'content': 'Ak+TS67+3gCjS53w0+eQiqv5bzpwqYyG35UpY+t59WbHpQbUpK2WsiHDgRNwaNMWb6YBhwPeQSUYEC3lsJPojwoAAABZeyJvcmlnaW4iOiJodHRwczovL3JlY2VwdGVuLm1pY2hpZWxrb25pbmcubmw6NDQzIiwiZmVhdHVyZSI6IldlYk1DUCIsImV4cGlyeSI6MTgwNjM2NDgwMH0=',
+        },
+      ],
     },
   },
   css: ['~/assets/css/base.css'],
