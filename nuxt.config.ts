@@ -18,8 +18,14 @@ export default defineNuxtConfig({
       },
       meta: [
         {
+          'key': 'origin-trial-chrome',
           'http-equiv': 'origin-trial',
           'content': 'Ak+TS67+3gCjS53w0+eQiqv5bzpwqYyG35UpY+t59WbHpQbUpK2WsiHDgRNwaNMWb6YBhwPeQSUYEC3lsJPojwoAAABZeyJvcmlnaW4iOiJodHRwczovL3JlY2VwdGVuLm1pY2hpZWxrb25pbmcubmw6NDQzIiwiZmVhdHVyZSI6IldlYk1DUCIsImV4cGlyeSI6MTgwNjM2NDgwMH0=',
+        },
+        {
+          'key': 'origin-trial-edge',
+          'http-equiv': 'origin-trial',
+          'content': 'A1Dtu3aivHHEzutiftpNCctZoAMDw5HhDb/TppPyGEeFae0+SDdWPB58igKmmvHloMyjuMYuJesaurrKb4q8Ji8AAABZeyJvcmlnaW4iOiJodHRwczovL3JlY2VwdGVuLm1pY2hpZWxrb25pbmcubmw6NDQzIiwiZmVhdHVyZSI6IldlYk1DUCIsImV4cGlyeSI6MTgwMDA0NjAxMn0=',
         },
       ],
     },
