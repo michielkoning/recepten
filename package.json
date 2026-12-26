@@ -21,7 +21,7 @@
     "eslint-plugin-vue": "^10.14.0",
     "postcss-custom-media-generator": "^1.1.0",
     "postcss-html": "^1.8.1",
-    "postcss-import": "^16.2.0",
+    "postcss-import": "^17.0.1",
     "postcss-mixins": "^12.1.2",
     "postcss-preset-env": "^11.6.3",
     "postcss-url": "^10.1.4",
