@@ -42,7 +42,7 @@
     "@m11g/library": "^0.0.45",
     "@nuxt/content": "^3.17.0",
     "@nuxt/eslint": "1.17.0",
-    "@nuxt/fonts": "0.14.0",
+    "@nuxt/fonts": "1.2.2",
     "@vite-pwa/nuxt": "^2.0.5",
     "eslint": "^10.17.0",
     "nuxt": "^4.7.1",
